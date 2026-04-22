@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Node.js
+node_modules/
+.next/
+
+# Env
+.env
+
+# System
+.DS_Store
+Thumbs.db
